@@ -25,6 +25,7 @@
     "@eslint/eslintrc": "^3"
   },
   "overrides": {
+    "cross-spawn": "^7.1",
     "@typescript-eslint/typescript-estree": {
       "minimatch": "^11.0.10"
     }
